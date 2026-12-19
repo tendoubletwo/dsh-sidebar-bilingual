@@ -1,0 +1,25 @@
+# Changelog
+
+## v0.12.0 — 2026-12-20
+
+The first public source release of **DSH Sidebar Bilingual**.
+
+### Highlights
+
+- Sentence-by-sentence Simplified-Chinese translation directly after each original sentence, with source-matched font size, line height, weight, family, alignment and column width.
+- Persistent per-page highlights, in-page answer cards, and a full note editor / notes list that survive reloads.
+- Automatic subject study folders with one child chat per website and bounded cross-site knowledge sharing.
+- Bilingual video captions: the Chinese line stays centred just below the live original at half the original caption size, while the source is still streaming.
+- Edge neural German/English voices with slow modes and offline fallback; highlights, questions and answers can be read aloud from the answer card.
+- Sidebar start page **New webpage** entry with 12 quick links, persistent sidebar pages across session switches, and a source-chat return button / `Alt+R`.
+- Fast first paint: viewport-prioritised first batch, larger later batches, and a separate priority lane for live captions.
+
+### Known boundaries
+
+- Translation uses Edge's keyless, unofficial translation endpoint; online voices use Edge's online neural speech service. Both require network access and may be rate-limited or changed by Microsoft.
+- Only the top-level document is translated (no iframe, cross-origin child frame or Shadow DOM).
+- The optional local `app.asar` patch for persistent website logins is a machine-local compatibility patch, not part of this source release.
+
+## Earlier development builds
+
+Versions 0.1.0–0.11.0 were local development builds: bilingual sidebar browser, highlight/popup and note persistence, automatic study workspaces, quick links, bilingual captions and fullscreen handling, and natural voices. See the README for the final behaviour.
