@@ -1,6 +1,6 @@
 {
   "name": "dsh-sidebar-bilingual",
-  "version": "0.12.0",
+  "version": "0.12.1",
   "private": true,
   "type": "module",
   "description": "DSH sidebar study browser: fast cached bilingual translations with source-matched typography, bilingual video captions and fullscreen, highlight-persisted answers and notes, automatic subject study folders and per-site chats, persistent browser login, quick links, return-to-source, fast natural German/English voices with offline fallback, and read-aloud inside question/answer cards.",

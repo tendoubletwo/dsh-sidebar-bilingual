@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.12.1 — 2026-12-20
+
+### Fixed
+
+- **Answers now appear in the target study chat's in-page answer card after auto-archiving switches conversations.** The pending question is seeded into the renderer's shared annotation store before switching, and the finished answer is written there directly. The destination page can therefore show the completed answer even when the original source webview has already been destroyed. The old-webview `finishQuestion` call remains only as a best-effort immediate update for the still-mounted page.
+- Added regression coverage for this handoff: it simulates the source webview being destroyed immediately after auto-switch and verifies that the finished answer still reaches the shared store.
+
 ## v0.12.0 — 2026-12-20
 
 The first public source release of **DSH Sidebar Bilingual**.

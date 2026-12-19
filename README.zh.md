@@ -30,7 +30,14 @@
 
 ## 安装
 
-本项目是 **DeepSeek Harness Desktop** 的本地插件包（DSH bundle）。在 DSH 的插件管理中把 `dsh-sidebar-bilingual` 目录安装/启用到当前 desktop profile，然后重启或刷新 DSH 即可。要求 DSH 版本包含 `sidebar-right` 与 `workspace-controller` 客户端 API。
+本项目是 **DeepSeek Harness Desktop** 的插件包（DSH bundle），要求 DSH 版本包含 `sidebar-right` 与 `workspace-controller` 客户端 API。
+
+1. 打开 DSH Desktop，在左侧栏点击 **插件**。
+2. 点击右上角黑色按钮 **＋ 添加插件**。弹出的窗口里有一个输入框，提示为“输入插件的包名、GitHub 仓库地址或本地目录路径”。这里**不是**文件选择框。
+3. 把 `https://github.com/tendoubletwo/dsh-sidebar-bilingual` 整个粘贴进去，输入框下方的 **安装** 会变成可点击的黑色按钮，点击它。
+4. 按界面提示重启或刷新 DSH。之后在 **插件** 列表中确认 `dsh-sidebar-bilingual` 已启用；打开任意网页后，侧边栏应出现“双语浏览器 / 译”等界面。
+
+如果无法直接访问 GitHub，也可以下载 Release 中的 `dsh-sidebar-bilingual-0.12.1.zip` 并解压，然后在第 2 步的输入框里粘贴解压后的 `dsh-sidebar-bilingual` 文件夹的**绝对路径**。该文件夹里应当直接能看到 `package.json`；不要把上一层目录或 zip 文件本身填进去。
 
 打包文件包含 `lib/`、`vendor/ws/`、`cordis.patch.yml`、`icon.svg` 和两份 README。下方最后一节介绍了保持网站登录状态所需的本地 `app.asar` 补丁：它属于可选的本机兼容步骤，不包含在本仓库中；不应用时，翻译、笔记、问答、字幕和语音功能仍可正常使用，只是网站 Cookie 是否跨重启保留由 DSH 自身决定。
 

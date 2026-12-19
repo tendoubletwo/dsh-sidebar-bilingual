@@ -30,7 +30,14 @@ This is a local plugin for DeepSeek Harness Desktop. While reading a foreign-lan
 
 ## Install
 
-This repository is a local **DeepSeek Harness Desktop** bundle. Install or enable the `dsh-sidebar-bilingual` directory as a bundle in the current desktop profile through DSH's plugin manager, then restart or refresh DSH. It requires a DSH release that provides the `sidebar-right` and `workspace-controller` client APIs.
+This is a **DeepSeek Harness Desktop** bundle. It requires a DSH release that provides the `sidebar-right` and `workspace-controller` client APIs.
+
+1. Open DSH Desktop and click **插件** in the left sidebar.
+2. Click the black **＋ 添加插件** button at the top right. A dialog with a single text field opens; its hint reads “输入插件的包名、GitHub 仓库地址或本地目录路径”. This is **not** a file picker.
+3. Paste the complete repository URL `https://github.com/tendoubletwo/dsh-sidebar-bilingual`. The **安装** button below the field turns black and clickable; click it.
+4. Restart or refresh DSH when prompted. Then check that `dsh-sidebar-bilingual` appears enabled in the **插件** list and that opening a webpage shows the bilingual browser controls.
+
+If GitHub is not directly reachable, download and extract `dsh-sidebar-bilingual-0.12.1.zip` from Releases, then paste the absolute path of the extracted `dsh-sidebar-bilingual` folder into the same field in step 2. The folder you paste must directly contain `package.json`, not the zip or its parent directory.
 
 The package contains `lib/`, `vendor/ws/`, `cordis.patch.yml`, `icon.svg` and both READMEs. The last section below describes the optional local `app.asar` patch for keeping website logins across restarts; that patch is not part of this repository. Without it, translation, notes, questions, captions and speech still work; whether website cookies survive a restart depends on DSH's default behaviour.
 
