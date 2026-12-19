@@ -5,6 +5,14 @@
 > **DSH Sidebar Bilingual**：把 DeepSeek Harness 的侧边栏浏览器，变成可以逐句精读、边看边问、自动整理知识的学习工作台。  
 > English documentation: [README.md](./README.md)
 
+[![通过微信支付赞助](https://img.shields.io/badge/Sponsor-WeChat%20Pay-07C160?logo=wechat&logoColor=white)](SPONSORS.md)
+
+## 赞助 / Sponsor
+
+如果这个项目对你的学习有帮助，欢迎扫码通过微信支付支持作者。付款由作者直接收取；请先阅读 [赞助说明](SPONSORS.md) 并核对收款方。
+
+<img src="assets/sponsors/wechat-pay.jpg" alt="微信支付赞助二维码 — tendoubletwo(**泽)" width="280">
+
 ## 简介
 
 这是一个运行在 DeepSeek Harness 桌面端里的本地插件：读外语网页时，它把译文放在每一句原文的正下方；看视频时，它把中文字幕居中托在英文字幕下；遇到想弄懂的地方，选中文字就能提问、做笔记或听自然语音。插件还会按主题自动建立学习文件夹，并为每个网站单独维护一条学习对话。

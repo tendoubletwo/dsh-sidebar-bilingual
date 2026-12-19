@@ -5,6 +5,14 @@ A DSH desktop bundle that shows a Simplified-Chinese translation immediately aft
 > **DSH Sidebar Bilingual** turns the DeepSeek Harness side browser into a reading and study workbench: sentence-by-sentence translation, in-page Q&A and notes, automatic subject folders, bilingual video captions, and natural text-to-speech.  
 > 中文说明：[README.zh.md](./README.zh.md)
 
+[![Sponsor via WeChat Pay](https://img.shields.io/badge/Sponsor-WeChat%20Pay-07C160?logo=wechat&logoColor=white)](SPONSORS.md)
+
+## Sponsor / 赞助
+
+If this project helps your study, you can support its maintenance by scanning the **WeChat Pay** QR code below. The tip is collected directly by the author; please read the [Sponsor terms](SPONSORS.md) first and check the recipient name in WeChat Pay before paying.
+
+<img src="assets/sponsors/wechat-pay.jpg" alt="WeChat Pay sponsor QR code — tendoubletwo(**泽)" width="280">
+
 ## Overview
 
 This is a local plugin for DeepSeek Harness Desktop. While reading a foreign-language page, it shows each Chinese translation directly below its source sentence. While watching a video, it displays a centred Chinese caption at half the source font size. Selected text can be sent as a question, turned into a persistent note, or read aloud with natural German/English voices. Questions are filed automatically into a subject folder with a separate chat for each website.
