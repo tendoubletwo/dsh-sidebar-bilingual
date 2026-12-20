@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.13.3 — 2026-12-20
+
+### Fixed
+
+- **Follow-up replies are appended after the original answer.** Earlier versions replaced the saved answer when a later assistant reply arrived in the study chat. The in-page answer card now keeps the original answer intact and adds each new follow-up below it, separated by a subtle divider (`追问解答`, then `追问解答 2`, …). Repeated observations of the same reply are de-duplicated, older answers remain readable, and the same card still updates automatically on the page.
+- The stored answer limit was raised so the original answer and several follow-ups fit; if an extraordinarily long card approaches the limit, the newest follow-up is preserved instead of being discarded silently.
+
 ## v0.13.2 — 2026-12-20
 
 ### Added

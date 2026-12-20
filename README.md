@@ -20,7 +20,7 @@ This is a local plugin for DeepSeek Harness Desktop. While reading a foreign-lan
 ### Highlights
 
 - **Sentence-level bilingual reading** — splits at real sentence endings, keeps the source text untouched and gives each translation the source's font size, alignment, line height and column width. Headings stay heading-sized; centred text stays centred.
-- **Persistent page knowledge** — asked passages are highlighted and their answer card opens in the page; click a highlight to reopen it. Follow-up replies in the study chat update the same in-page answer card automatically. Notes can be added, edited, deleted and listed per page, and survive refresh or another visit.
+- **Persistent page knowledge** — asked passages are highlighted and their answer card opens in the page; click a highlight to reopen it. Follow-up replies in the study chat are **appended after the original answer** in the same in-page answer card: the original answer is never cleared or overwritten, and multiple follow-ups stay in order. Notes can be added, edited, deleted and listed per page, and survive refresh or another visit.
 - **Natural voices** — Tanja / Christoph (German) and Ava / Andrew (English) via Edge online neural voices, with slow modes and automatic local fallback. The highlighted source, your question and the answer can all be read aloud from the in-page popup.
 - **Automatic subject filing** — opening a German learning site creates a “German study” workspace with a separate chat per site. New questions can reference compact knowledge summaries from sibling sites in the same subject.
 - **Bilingual video captions** — a readable overlay over YouTube and similar players: Chinese sits directly under the live original at half size, centred over the video. Captions keep updating while the sentence is still growing; fullscreen and scrolling popups work.
@@ -37,7 +37,7 @@ This is a **DeepSeek Harness Desktop** bundle. It requires a DSH release that pr
 3. Paste the complete repository URL `https://github.com/tendoubletwo/dsh-sidebar-bilingual`. The **安装** button below the field turns black and clickable; click it.
 4. Restart or refresh DSH when prompted. Then check that `dsh-sidebar-bilingual` appears enabled in the **插件** list and that opening a webpage shows the bilingual browser controls.
 
-If GitHub is not directly reachable, download and extract `dsh-sidebar-bilingual-0.13.2.zip` from Releases, then paste the absolute path of the extracted `dsh-sidebar-bilingual` folder into the same field in step 2. The folder you paste must directly contain `package.json`, not the zip or its parent directory.
+If GitHub is not directly reachable, download and extract `dsh-sidebar-bilingual-0.13.3.zip` from Releases, then paste the absolute path of the extracted `dsh-sidebar-bilingual` folder into the same field in step 2. The folder you paste must directly contain `package.json`, not the zip or its parent directory.
 
 The package contains `lib/`, `vendor/ws/`, `cordis.patch.yml`, `icon.svg` and both READMEs. The last section below describes the optional local `app.asar` patch for keeping website logins across restarts; that patch is not part of this repository. Without it, translation, notes, questions, captions and speech still work; whether website cookies survive a restart depends on DSH's default behaviour.
 
