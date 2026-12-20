@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.13.2 — 2026-12-20
+
+### Added
+
+- Context-aware questions: when asking from a selection, include up to 1,400 characters before it and 1,100 after it, and ask for a standalone reading first and a context-aware reading second.
+- Answer cards now have read-aloud buttons for the highlighted source, the question and the answer, reusing the natural German/English voices with local fallback.
+
+### Fixed
+
+- **Follow-up replies now update the original webpage highlight.** Continue the conversation in a study chat and the plugin watches that chat for later assistant replies, writes the new answer back to the matching saved annotation, and refreshes its in-page answer card. Clicking an older highlight makes it the active one for the next follow-up. Pending requests are paused while a new question or retry waits, and watchers are cleaned up with the plugin.
+- Translation reliability: sentence-by-sentence bilingual layout with source-matched typography, YouTube/feed pages, half-size centered video captions, and a persistent three-lane translation cache.
+
 ## v0.12.1 — 2026-12-20
 
 ### Fixed

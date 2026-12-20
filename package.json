@@ -1,9 +1,9 @@
 {
   "name": "dsh-sidebar-bilingual",
-  "version": "0.12.1",
+  "version": "0.13.2",
   "private": true,
   "type": "module",
-  "description": "DSH sidebar study browser: fast cached bilingual translations with source-matched typography, bilingual video captions and fullscreen, highlight-persisted answers and notes, automatic subject study folders and per-site chats, persistent browser login, quick links, return-to-source, fast natural German/English voices with offline fallback, and read-aloud inside question/answer cards.",
+  "description": "DSH sidebar study browser: fast cached bilingual translations with source-matched typography, bilingual video captions and fullscreen, context-aware highlighted answers that stay updated with follow-up replies and include read-aloud playback, persistent page notes, automatic subject study folders and per-site chats, quick links, return-to-source, and fast natural German/English voices with offline fallback.",
   "license": "MIT",
   "keywords": ["deepseek-harness", "dsh-plugin", "translation", "bilingual", "study", "youtube-captions", "text-to-speech", "edge-tts"],
   "repository": {
